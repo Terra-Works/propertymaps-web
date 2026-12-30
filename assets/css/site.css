@@ -514,6 +514,14 @@ p { margin: 0 0 1em; }
 .terms > div + div { padding-left: clamp(12px, 2.5vw, 32px); border-left: 1px solid var(--line); }
 .terms strong { display: block; font-size: clamp(1.75rem, 3vw, 2.5rem); letter-spacing: -0.03em; color: var(--navy); line-height: 1.1; margin-bottom: 8px; }
 .terms p { color: var(--muted); margin: 0; }
+.terms-title { margin: 0 0 16px; }
+.terms + .terms-title { margin-top: 48px; }
+.terms-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.terms-4 strong { font-size: clamp(1.5rem, 2.4vw, 2rem); margin: 6px 0 0; }
+@media (max-width: 1000px) and (min-width: 761px) {
+  .terms-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .terms-4 > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+}
 @media (max-width: 760px) {
   .terms { grid-template-columns: 1fr; }
   .terms > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
